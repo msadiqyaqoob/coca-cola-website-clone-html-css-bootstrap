@@ -118,14 +118,14 @@ span,
 .left,.fa-solid fa-arrow-left{
      position: relative;
     top: 265px;
-    left: 1600px;
+    left: 1350px;
 }
 
 
 .right, .fa-solid fa-arrow-right {
   position: relative;
     top: 215px;
-    right: 560px;
+    right: 270px;
 }
 
 .bg-none .card {
